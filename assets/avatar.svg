@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="RN Monogram Avatar">
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="avatarGlow" cx="30%" cy="25%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#avatarGrad)"/>
+  <rect width="240" height="240" rx="120" fill="url(#avatarGlow)"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+  <text x="120" y="138" text-anchor="middle" fill="#ffffff" font-family="Outfit, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="84" font-weight="700" letter-spacing="2">RN</text>
+</svg>

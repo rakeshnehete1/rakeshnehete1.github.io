@@ -1,0 +1,155 @@
+\documentclass[10pt, a4paper]{article}
+
+\usepackage[margin=0.5in, top=0.42in, bottom=0.42in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage{array}
+
+\definecolor{headingindigo}{HTML}{4f46e5}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=headingindigo,
+    urlcolor=headingindigo,
+    pdfauthor={Rakesh P. Nehete},
+    pdftitle={Rakesh P. Nehete Resume - Principal DevOps Engineer},
+    pdfsubject={Resume}
+}
+
+\titleformat{\section}{\large\bfseries\color{headingindigo}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+\newcommand{\roleheader}[4]{%
+    \noindent\textbf{#1} \hfill \textit{#2}\\
+    \textit{#3} \hfill #4\par\vspace{2pt}
+}
+
+\setlist[itemize]{nosep, left=0.16in, label=\textbullet, itemsep=1.2pt, topsep=1.5pt}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries Rakesh P. Nehete}\\[2pt]
+    {\small\bfseries\color{headingindigo} Principal DevOps Engineer}\\[4pt]
+    Pune, India \enspace|\enspace
+    \href{mailto:rakeshnehete1@gmail.com}{rakeshnehete1@gmail.com} \enspace|\enspace
+    +91 9860723789 \enspace|\enspace
+    \href{https://github.com/rakeshnehete1}{GitHub} \enspace|\enspace
+    \href{https://rakeshnehete1.github.io}{rakeshnehete1.github.io}
+    % TODO: Add LinkedIn once URL is ready:
+    % \enspace|\enspace \href{https://www.linkedin.com/in/HANDLE/}{LinkedIn}
+\end{center}
+
+\section{Professional Summary}
+Principal DevOps Engineer with 11+ years of experience across Linux systems administration, AWS cloud infrastructure, Kubernetes, and enterprise data center operations. Currently at ACL Digital in Pune, leading cloud platform automation, Terraform-backed EKS and GitOps delivery, DevSecOps workflows, and observability across production environments. Grounded in hands-on telecom and financial services experience spanning live storage migrations, RHEL upgrades, security hardening, and cost optimization.
+
+\section{Impact Snapshot}
+\begin{itemize}
+    \item Delivered \textbf{14 million/year} in customer cost savings while managing product deployments and changes with Ansible at ACL Digital.
+    \item Built Terraform-provisioned \textbf{AWS EKS} infrastructure with Helm charts and \textbf{Flux + GitHub Actions} GitOps continuous delivery workflows.
+    \item Engineered end-to-end shell automation for \textbf{VMware-to-AWS} Linux server migrations and \textbf{Kubespray} Kubernetes cluster provisioning and node scaling.
+    \item Led enterprise data center programs including zero-impact live SAN storage migrations, \textbf{6 quarterly OS security patching cycles}, and Nexus switch replacements for Idea Cellular.
+\end{itemize}
+
+\section{Cloud, DevOps and Platform Leadership}
+\begin{itemize}
+    \item \textbf{Kubernetes \& GitOps Delivery}
+    \begin{itemize}
+        \item Provisioned AWS EKS clusters using Terraform and managed application releases via Helm charts.
+        \item Automated continuous delivery using Flux and GitHub Actions-based GitOps workflows, plus Kubespray cluster builds on AWS EC2 and VMware VMs.
+    \end{itemize}
+    \item \textbf{Automation, CI/CD \& DevSecOps}
+    \begin{itemize}
+        \item Implemented Jenkins CI/CD and DevSecOps pipelines with Git workflows, and automated developer/QA delivery of logs and MySQL query results.
+        \item Developed menu-driven shell automation for VMware-to-AWS migrations and Python AWS Lambda functions for EC2/RDS start/stop, backup, and cleanup.
+    \end{itemize}
+    \item \textbf{Security \& Observability}
+    \begin{itemize}
+        \item Deployed AWS WAF custom rules with automation and AWS CloudFront to protect web workloads against exploits and bots while improving delivery speed.
+        \item Rolled out Icinga2 monitoring with custom scripts integrated with PagerDuty across dev, staging, and production environments; operated CloudWatch, New Relic, and OpsRamp.
+    \end{itemize}
+\end{itemize}
+
+\section{Technical Skills}
+\begin{tabular}{@{} l p{13.4cm} @{}}
+\textbf{DevOps \& Containers} & Jenkins, Ansible, Docker, Kubernetes (AWS EKS, Kubespray), Helm, Flux \\[3pt]
+\textbf{CI/CD \& GitOps} & Jenkins, GitHub Actions, Git workflows, Flux, DevSecOps pipelines \\[3pt]
+\textbf{Automation \& IaC} & Terraform, AWS CloudFormation, Ansible, Shell Scripting, Python (AWS Lambda) \\[3pt]
+\textbf{AWS \& Virtualization} & EC2, EBS, AMI/Snapshots, Auto Scaling, ELB (ALB/NLB), Route 53, VPC, S3, RDS, ECS, EKS, SNS, CloudFront, CloudTrail, Config, Squid Proxy, VMware, OpenStack (basic) \\[3pt]
+\textbf{Monitoring \& Alerting} & New Relic, Icinga2, Vistara/OpsRamp, Amazon CloudWatch, PagerDuty, NMON, MRTG, iftop \\[3pt]
+\textbf{Security Tooling} & Prisma, AWS GuardDuty, Trend Micro, Iraje, Cloudlytics, AWS WAF, F5 WAF, Amazon Inspector, FireEye, BucketAV, Cloud Conformity, CIS hardening \\[3pt]
+\textbf{OS \& Data Center} & RHEL 5/6/7, CentOS, Ubuntu, Lubuntu, LVM, SAN/Multipath/LUNs, RJ45 \& FCoE NIC Bonding, HMC/IMM, RAID, CBMR, REAR, dump/xfsdump, YUM repos, Active Directory \\[3pt]
+\textbf{Ticketing \& Ops} & BMC Remedy, OpsRamp, Jira Service Desk, Slack Webhooks, AWS Chatbot, ITIL \\
+\end{tabular}
+
+\newpage
+\section{Experience}
+
+\roleheader{ACL Digital}{Pune, India}{Principal DevOps Engineer}{April 2022 to Present}
+\noindent\textit{Projects:} British Telecom, TIBCO Product Documentation, Studysnap, Automated VMware-to-AWS Server Migration, Trillio\par\vspace{1pt}
+\begin{itemize}
+    \item Managed, maintained, executed changes, and deployed products using Ansible, achieving 14 million/year in customer cost savings.
+    \item Built Kubernetes infrastructure on AWS EKS using Terraform, deploying applications via Helm charts and Flux + GitHub Actions GitOps workflows.
+    \item Implemented CI/CD pipelines using Git workflows and Jenkins, and implemented DevSecOps pipelines using Jenkins.
+    \item Developed and implemented a fully automated, menu-driven shell script to migrate VMware-based Linux servers to AWS infrastructure, reducing manual effort.
+    \item Built shell script automation to provision Kubernetes clusters using Kubespray on AWS EC2 and VMware VMs, including node addition in existing clusters.
+    \item Implemented open-source Icinga2 monitoring with custom scripts, integrated with PagerDuty for on-call alerts across dev, staging, and production.
+    \item Automated delivery of application logs and MySQL query results for developers and QA teams using Jenkins.
+    \item Implemented AWS WAF with custom rules and security automation against web exploits and bots, and AWS CloudFront for static and dynamic content delivery.
+    \item Troubleshot, analyzed, and resolved Linux OS issues; foundational knowledge of OpenStack and its components.
+\end{itemize}
+
+\vspace{4pt}
+\roleheader{Blazeclan Technology}{Pune, India}{Sr. Cloud Operations Engineer (AWS + Linux)}{May 2019 to March 2022}
+\noindent\textit{Client / Project:} HDFC-AMC / HDFC Mutual Fund\par\vspace{1pt}
+\begin{itemize}
+    \item Designed, created, secured, and maintained 2-tier and 3-tier AWS web architectures with security best practices and cost optimization.
+    \item Operated EC2, EBS, AMI backup/snapshot restore, Auto Scaling, ELB (ALB \& NLB), Route 53, SNS, CloudFront, VPC, CloudTrail, Config, GuardDuty, Trusted Advisor, and Amazon Inspector.
+    \item Worked on Amazon ECS and containerized microservices, deploying Docker containers using Jenkins CI/CD pipelines.
+    \item Configured Python AWS Lambda functions to automate EC2 and RDS start/stop, backup, and deletion schedules.
+    \item Integrated operational events with Slack webhooks and AWS Chatbot; configured CloudWatch for critical system checks, performance, and security.
+    \item Authored bootstrap and cron shell scripts to ship server/app logs to S3, handle root disk full issues, send port-down alerts, and simplify logins.
+    \item Implemented Squid proxy in AWS, performed server hardening with Ansible, used CloudFormation (basic), Git, and Docker, and resolved patching, repository, filesystem, and deployment issues.
+    \item Partnered with third-party teams to install, configure, and test AWS security tools including F5 WAF, FireEye, BucketAV, and Cloud Conformity.
+\end{itemize}
+
+\vspace{4pt}
+\roleheader{IBM India Pvt. Ltd.}{Pune, India}{Linux Administrator / Service Delivery Specialist}{August 2016 to May 2019}
+\noindent\textit{Client:} Idea Cellular Pvt. Ltd., Hinjewadi Data Centre\par\vspace{1pt}
+\begin{itemize}
+    \item Installed and configured chassis and servers with RAID setup, building RHEL 5, 6, and 7 on VMware and IBM X-Series hardware (BladeCenter, Flex chassis, standalone).
+    \item Administered remote systems via PuTTY, X11, HMC (Hardware Management Console), and IMM (Integrated Management Module).
+    \item Performed CIS server hardening, package management, and custom YUM repository setup (local, FTP, HTTP, custom).
+    \item Configured RJ45 and FCoE NIC bonding/teaming with failover/failback; managed SAN storage LUNs using LVM and multipath configuration.
+    \item Executed live production server storage migrations without impacting applications, and ran P2P/P2V hardware refreshes migrating RHEL 5/6 to RHEL 7.
+    \item Handled production OS backup/restoration using dump, xfsdump, CBMR, and REAR utilities; monitored performance using NMON.
+    \item Operated within ITIL incident/change management; replaced faulty sysplanar, HDD, NIC, IO/FC module, blower, and memory components.
+    \item Owned major data center activities: firmware updates, 6 quarterly OS security patching cycles, and Nexus network switch replacements.
+\end{itemize}
+
+\vspace{4pt}
+\roleheader{Persistent Systems Ltd. (Client)}{Pune, India}{Linux Support Engineer}{December 2014 to June 2016}
+\begin{itemize}
+    \item Installed and configured UI and non-UI applications per client requests, handing systems over within BMC Remedy ticket SLA targets.
+    \item Administered Linux servers hosted on the FreeBird private cloud and joined Linux machines to Windows Active Directory domain networks.
+    \item Managed disks and swap using LVM, resolved Linux OS issues, and coordinated escalated support cases with Red Hat customer support.
+\end{itemize}
+
+\vspace{4pt}
+\roleheader{Telegenisys India Pvt. Ltd.}{Pune, India}{Linux Engineer}{April 2014 to December 2014}
+\begin{itemize}
+    \item Installed and remotely administered CentOS, Lubuntu, and Ubuntu servers via PuTTY, VNC Server, xrdp, and rdesktop.
+    \item Managed DansGuardian web content filtering, monitored network traffic with MRTG and iftop, and deployed RPM and Debian packages.
+\end{itemize}
+
+\section{Education}
+\begin{itemize}
+    \item Bachelor of Engineering in Computer Engineering, Pune University, 2013.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" role="img" aria-label="Telegenisys India">
+  <defs>
+    <linearGradient id="tgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="88" height="88" rx="16" fill="#f0fdfa"/>
+  <rect x="6" y="6" width="76" height="76" rx="12" fill="url(#tgGrad)"/>
+  <text x="44" y="53" text-anchor="middle" fill="#ffffff" font-family="Outfit, 'Segoe UI', system-ui, sans-serif" font-size="26" font-weight="700" letter-spacing="1">TG</text>
+</svg>
